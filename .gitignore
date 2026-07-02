@@ -1,0 +1,5 @@
+src/main/webapp/WEB-INF/web.xml
+build/
+.settings/
+.classpath
+.project
